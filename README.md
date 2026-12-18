@@ -1,6 +1,6 @@
-# FrameFinder 0.2.3
+# FrameFinder 0.2.4
 
-[Завантажити для Mac з Apple Silicon](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.2.3/FrameFinder-macos-arm64.zip)
+[Завантажити для Mac з Apple Silicon](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.2.4/FrameFinder-macos-arm64.zip)
 
 Для macOS 13 або новішої. Розпакуй ZIP і перенеси FrameFinder.app у папку Applications у своєму домашньому каталозі (~/Applications). Якщо такої папки немає, створи її. Перевірка оновлень вмикається під час запуску. Для неї не потрібен акаунт GitHub.
 
@@ -8,6 +8,6 @@
 
 ## Зміни
 
-На головному екрані поруч із назвою FrameFinder тепер видно номер встановленої версії. Після перезапуску можна одразу перевірити, чи застосувалося оновлення.
+Кнопка «Перевірити оновлення» щоразу запитує свіжий опис версії, щоб зменшити затримку після публікації. Автоматичні перевірки під час запуску й кожні 6 годин працюють як раніше.
 
-SHA-256 ZIP · 86d9fd929a267af9ab7706ae296b3bb3cb1ef36d4f9d8dfc6ea553bf816b8053
+SHA-256 ZIP · 6c08d77ba4e79814731c6ba999c2c84502d16307f4cf4b00b7bc2c818dfae1fa
