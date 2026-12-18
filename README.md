@@ -12,10 +12,10 @@
 
 SHA-256 ZIP · b1d5b36e1888f0f82358feff00644b800ead144cdab6f4683d7d234eca13ba51
 
-## Windows x64 · 0.3.0
+## Windows x64 · 0.3.1
 
-[Завантажити інсталятор для Windows 10 (версія 2004+) та Windows 11](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.3.0/FrameFinder-windows-x64.exe)
+[Завантажити інсталятор для Windows 10 (версія 2004+) та Windows 11](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.3.1/FrameFinder-windows-x64.exe)
 
 Потрібне підключення до інтернету під час першого запуску аналізу для отримання FFmpeg та за потреби WebView2. Додаткові компоненти YouTube завантажуються при першому використанні. Відео аналізується локально. Інсталятор без сертифіката Authenticode, тому Windows може показати попередження. Перевірте походження і SHA-256 перед запуском.
 
-SHA-256 · 627901260282d83f3ee6b314510a79148e2c778109519c7bff1d879868fbc6e5
+SHA-256 · 247a23acb1ab88bfbe7e47c5efdc2db42067d1e70211b92bca2d45117ce1df2a
