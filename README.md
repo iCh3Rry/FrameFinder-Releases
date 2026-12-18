@@ -1,6 +1,6 @@
-# FrameFinder 0.2.5
+# FrameFinder 0.2.6
 
-[Завантажити для Mac з Apple Silicon](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.2.5/FrameFinder-macos-arm64.zip)
+[Завантажити для Mac з Apple Silicon](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.2.6/FrameFinder-macos-arm64.zip)
 
 Для macOS 13 або новішої. Розпакуй ZIP і перенеси FrameFinder.app у папку Applications у своєму домашньому каталозі (~/Applications). Якщо такої папки немає, створи її. Перевірка оновлень вмикається під час запуску. Для неї не потрібен акаунт GitHub.
 
@@ -8,6 +8,6 @@
 
 ## Зміни
 
-Оновлено завантаження з FEX. Якщо прямий запит не вдається, видно причину й можна повторити спробу або відкрити сторінку FEX у FrameFinder. Після завантаження оригіналу аналіз починається автоматично.\n
+Під час завантаження з FEX видно назву відео, смугу прогресу, відсоток і завантажений обсяг. Якщо розмір невідомий, показується кількість отриманих даних.
 
-SHA-256 ZIP · fbd980078e31bf39c5886661e203e38e4c138bf4ff69caa75a96b18659a035b4
+SHA-256 ZIP · b1d5b36e1888f0f82358feff00644b800ead144cdab6f4683d7d234eca13ba51
