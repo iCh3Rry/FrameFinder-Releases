@@ -1,6 +1,6 @@
-# FrameFinder 0.2.1
+# FrameFinder 0.2.2
 
-[Завантажити для Mac з Apple Silicon](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.2.1/FrameFinder-macos-arm64.zip)
+[Завантажити для Mac з Apple Silicon](https://raw.githubusercontent.com/iCh3Rry/FrameFinder-Releases/main/v0.2.2/FrameFinder-macos-arm64.zip)
 
 Для macOS 13 або новішої. Розпакуй ZIP і перенеси FrameFinder.app у папку Applications у своєму домашньому каталозі (~/Applications). Якщо такої папки немає, створи її. Перевірка оновлень вмикається під час запуску. Для неї не потрібен акаунт GitHub.
 
@@ -8,6 +8,6 @@
 
 ## Зміни
 
-Перемикач «Віддавати перевагу усмішці» залишився лише в налаштуваннях відбору (⌘,). Збережений вибір і правила відбору кадрів не змінилися.
+Оновлення показує окремі етапи завантаження й перевірки. Перед перезапуском FrameFinder перевіряє готовність помічника та закриває вікно оновлення. Якщо перезапуск затримується, з’являється підказка.
 
-SHA-256 ZIP · 17cb0d07a17aa929ff14a2f5a473e80bc8a3f4c705880d6f27fa377d2c86553e
+SHA-256 ZIP · bf6ab4e05ef94bb501ffdd1723c2133f5db68ec7435dbb53d7d1e45ff17c80db
